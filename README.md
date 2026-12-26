@@ -112,7 +112,7 @@ I enjoy turning ideas into working things: websites, scripts, tiny tools, game m
       <img src="https://img.shields.io/github/stars/gy216/flask-blog?label=Stars&amp;style=flat-square&amp;color=gold" alt="Star 数量" />
       <img src="https://img.shields.io/github/forks/gy216/flask-blog?label=Forks&amp;style=flat-square&amp;color=lightgrey" alt="Fork 数量" />
     </td>
-    <td>把 GitHub Issues 当作数据库的极简博客系统：写文章 = 开 Issue，打标签 = 分类，Flask 负责把 Issue 渲染成网页。<br />A collection of Python scripts and experiments.</td>
+    <td>把 GitHub Issues 当作数据库的极简博客系统：写文章 = 开 Issue，打标签 = 分类，Flask 负责把 Issue 渲染成网页。<br />A minimalist blog system that uses GitHub Issues as a database: writing a post means opening an issue, using tags serves as categorization, and Flask handles rendering these issues into web pages.</td>
     <td>Python · Flask!</td>
   </tr>
   <tr>
@@ -132,7 +132,7 @@ I enjoy turning ideas into working things: websites, scripts, tiny tools, game m
       <img src="https://img.shields.io/github/stars/gy216/Flask-PythonCloudPan?label=Stars&amp;style=flat-square&amp;color=gold" alt="Star 数量" />
       <img src="https://img.shields.io/github/forks/gy216/Flask-PythonCloudPan?label=Forks&amp;style=flat-square&amp;color=lightgrey" alt="Fork 数量" />
     </td>
-    <td>基于Flask的存储系统，徐建的比赛用<br />An archived page-view project.</td>
+    <td>基于Flask的存储系统，徐建的比赛用<br />Xu Jian's competition use of a Flask-based storage system.</td>
     <td>Python · Flask</td>
   </tr>
 </table>
@@ -284,6 +284,6 @@ If you like my projects, feel free to buy me a coffee. Your support helps me mai
 ---
 
 <div align="center">
-  <sub>© 2026 果园编程 · 果园工作室 / GuoyuanCode Studio · Gandi Chang<br />
+  <sub>© 2027 果园编程 · 果园工作室 / GuoyuanCode Studio · Gandi Chang<br />
   英文翻译的很有心，你不来看看吗 / The English translation is really well done; don't you come and take a look?</sub>
 </div>
