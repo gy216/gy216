@@ -107,13 +107,13 @@ I enjoy turning ideas into working things: websites, scripts, tiny tools, game m
   </tr>
   <tr>
     <td>
-      <strong>🐍 PythonCode</strong><br />
-      <a href="https://github.com/gy216/PythonCode">仓库 Repo</a><br />
-      <img src="https://img.shields.io/github/stars/gy216/PythonCode?label=Stars&amp;style=flat-square&amp;color=gold" alt="PythonCode 的 Star 数量" />
-      <img src="https://img.shields.io/github/forks/gy216/PythonCode?label=Forks&amp;style=flat-square&amp;color=lightgrey" alt="PythonCode 的 Fork 数量" />
+      <strong>flask-blog</strong><br />
+      <a href="https://github.com/gy216/flask-blog">仓库 Repo</a><br />
+      <img src="https://img.shields.io/github/stars/gy216/flask-blog?label=Stars&amp;style=flat-square&amp;color=gold" alt="Star 数量" />
+      <img src="https://img.shields.io/github/forks/gy216/flask-blog?label=Forks&amp;style=flat-square&amp;color=lightgrey" alt="Fork 数量" />
     </td>
-    <td>Python 代码、脚本与小实验合集。<br />A collection of Python scripts and experiments.</td>
-    <td>Python · Scripts · Automation</td>
+    <td>把 GitHub Issues 当作数据库的极简博客系统：写文章 = 开 Issue，打标签 = 分类，Flask 负责把 Issue 渲染成网页。<br />A collection of Python scripts and experiments.</td>
+    <td>Python · Flask!</td>
   </tr>
   <tr>
     <td>
@@ -127,13 +127,13 @@ I enjoy turning ideas into working things: websites, scripts, tiny tools, game m
   </tr>
   <tr>
     <td>
-      <strong>📈 lllji</strong><br />
-      <a href="https://github.com/gy216/lllji">仓库 Repo</a><br />
-      <img src="https://img.shields.io/github/stars/gy216/lllji?label=Stars&amp;style=flat-square&amp;color=gold" alt="lllji 的 Star 数量" />
-      <img src="https://img.shields.io/github/forks/gy216/lllji?label=Forks&amp;style=flat-square&amp;color=lightgrey" alt="lllji 的 Fork 数量" />
+      <strong>📈 Flask-PythonCloudPan</strong><br />
+      <a href="https://github.com/gy216/Flask-PythonCloudPan">仓库 Repo</a><br />
+      <img src="https://img.shields.io/github/stars/gy216/Flask-PythonCloudPan?label=Stars&amp;style=flat-square&amp;color=gold" alt="Star 数量" />
+      <img src="https://img.shields.io/github/forks/gy216/Flask-PythonCloudPan?label=Forks&amp;style=flat-square&amp;color=lightgrey" alt="Fork 数量" />
     </td>
-    <td>早期浏览量相关项目的存档。<br />An archived page-view project.</td>
-    <td>Python · Archive</td>
+    <td>基于Flask的存储系统，徐建的比赛用<br />An archived page-view project.</td>
+    <td>Python · Flask</td>
   </tr>
 </table>
 
